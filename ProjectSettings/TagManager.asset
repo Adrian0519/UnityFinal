@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - fondo
+  - suelos
+  - Jugador
+  - Enemigo
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Jugador
+  - Water
+  - UI
+  - suelos
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Fondo
+    uniqueID: 2587407793
+    locked: 0
+  - name: Suelos
+    uniqueID: 1558337323
+    locked: 0
+  - name: Jugador
+    uniqueID: 3776059845
+    locked: 0
+  - name: Enemigo
+    uniqueID: 138243517
+    locked: 0
+  m_RenderingLayers:
+  - Default
